@@ -1,7 +1,7 @@
 # What is this?
-<img align="right" src="https://user-images.githubusercontent.com/29514424/37823274-5e1cd192-2ecc-11e8-892c-03e8b5eb0cca.png" alt="Error screen">  
+&nbsp;<img align="right" src="https://user-images.githubusercontent.com/29514424/37823274-5e1cd192-2ecc-11e8-892c-03e8b5eb0cca.png" alt="Error screen">
 Tab Session Manager replaced the session storage system from `storage.local API` to `IndexedDB` after version 3.0.0.
-This is an update that greatly improves performance, but problems that can not use indexedDB may occur due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) on firefox.  
+This is an update that greatly improves performance, but problems that can not use indexedDB may occur due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) on firefox.
 This problem is not specific to TSM, there is a problem with your browser profile.
 
 ### When updating from the past version and this error occurred:  
