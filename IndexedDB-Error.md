@@ -6,7 +6,8 @@ This problem is not specific to TSM, there is a problem with your browser profil
 
 ### When updating from the past version and this error occurred:  
 Please do not worry! The past sessions has not disappeared.
-**Once you install [version 2.1.1](https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/versions/#version-2.1.1) again, you can use it as before.**
+**Once you install [version 2.1.1](https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/versions/#version-2.1.1) again, you can use it as before**
+(Do not delete the add-on, please install overwrite).
 In order to use Version 3.0.0 or later, the following actions are required.
 
 # How to solve
