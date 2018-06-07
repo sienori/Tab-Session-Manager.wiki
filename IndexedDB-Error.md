@@ -20,7 +20,7 @@ If `false`, change it to `true` and restart firefox. TSM will be available.
 
 3. Please quit firefox and delete "storage" folder.  
 **Caution: Data on some add-ons and some of the services may be lost.  
-I recommend you to keep a copy of the file.  
+Please make sure to create a backup of the file.  
 Please execute after understanding the risk.**  
 ![explorer](https://user-images.githubusercontent.com/29514424/37826206-e7e80992-2ed5-11e8-92ec-7d8a51e6b29d.PNG)
 
