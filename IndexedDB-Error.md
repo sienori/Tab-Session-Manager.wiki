@@ -1,27 +1,55 @@
 # What is this?
 &nbsp;<img align="right" src="img/IndexedDBError.png" alt="Error screen">
-Tab Session Manager replaced the session storage system from `storage.local API` to `IndexedDB` since version 3.0.0.
-This is an update that greatly improves performance, but problems that can not use indexedDB may occur due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) on firefox.
+Tab Session Manager replaced the session storage system from `storage.local API` to `IndexedDB` since `Version 3.0.0`.
+This is an update that greatly improves performance, but problems that can not use IndexedDB may occur due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) on firefox.
 This problem is not specific to TSM, there is a problem with your browser profile.
 
-### When updating from the past version and this error occurred:  
-Please do not worry! The past sessions has not disappeared.
-**Once you install [version 2.1.1](https://addons.mozilla.org/en-US/firefox/addon/tab-session-manager/versions/#version-2.1.1) again, you can use it as before**
-(Do not delete the add-on, please install overwrite).
-In order to use Version 3.0.0 or later, the following actions are required.
+#### When updating from the previous version and this error occurred:  
+Please do not worry! The previous sessions has not disappeared.
+In order to use `Version 3.x.x`, it is necessary to solve the IndexedDB error according to the following procedure.
 
 # How to solve
 1. Please access `about:config` and confirm that the value of `dom.indexedDB.enabled` is `true`.  
 ![about:config](img/aboutConfig.png)  
 If `false`, change it to `true` and restart firefox. TSM will be available.
 
-2. Please access `about: profiles` and open the root directory.  
-![about:profiles](img/aboutProfiles.png)
+2. Please access `about: profiles` and open the `root directory`.  
+![about:profiles](img/aboutProfiles.png)  
 
-3. Please quit firefox and delete "storage" folder.  
-**Caution: Data on some add-ons and some of the services may be lost.  
-Please make sure to create a backup of the file.  
-Please execute after understanding the risk.**  
-![storage folder](img/storageFolder.png)
+3. Please quit Firefox.
 
-4. Please open firefox and TSM will be available.
+4. Please copy the `storage` folder to a different location and delete it.  
+**Be sure to back up. It is necessary to restore data later.**  
+![storage folder](img/storageFolder.png)   
+By deleting the `storage` folder, the IndexedDB error is resolved.
+
+#### If you update from `Version 2.x.x` to `Version 3.x.x`, the previous session will be available.
+#### If you have already used `Version 3.x.x`, restore the previous session in the following way.
+
+### Restore `Version 3.x.x` data
+
+5. Please open Firefox.
+
+6. Please access `about:debugging` and check that the `extension ID` of Tab Session Manager.  
+![about:debugging](img/aboutDebugging1.png)  
+![about:debugging](img/aboutDebugging2.png)  
+In this case `extension ID` is `de50ed3a-7f77-40bc-af2e-c5953d30edbb`.
+
+7. Please quit Firefox.
+
+8. The add-ons and services data are stored in `storage/default` folder backed up in `step 4`.
+The data of Tab Session Manager is included in the folder  starting from `moz-extension+++` and containing the `extension ID`, e.g. `moz-extension+++de50ed3a-7f77-40bc-af2e-c5953d30edbb`  
+![extension folder](img/extensionsFolder.png)  
+
+9. Please copy this folder (`moz-extension+++de50...`) to the `storage\default` folder. If the folder with the same name already exists, overwrite it.
+(By deleting the `storage` folder and starting firefox, you should have created an clean `storage` folder.)
+
+10. Please start firefox. The previous sessions will be loaded.
+
+### Restore other data
+The `storage` folder stores data of other add-ons and services.
+If you want to restore them, please copy the folder of each service to the `storage` folder in the same way as in the example above.  
+
+IndexedDB error occurs when a corrupted file exists in the `storage` folder. It is necessary to restore it by excluding corrupted files.
+
+Please Copy folders one by one and check whether IndexedDB error occurs each time. You can identify currupted files.
