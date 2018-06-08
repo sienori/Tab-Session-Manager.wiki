@@ -30,15 +30,15 @@ By deleting the `storage` folder, the IndexedDB error is resolved.
 
 5. Please open Firefox.
 
-6. Please access `about:debugging` and check that the `extension ID` of Tab Session Manager.  
+6. Please access `about:debugging` and check that the `Internal UUID` of Tab Session Manager.  
 ![about:debugging](img/aboutDebugging1.png)  
 ![about:debugging](img/aboutDebugging2.png)  
-In this case `extension ID` is `de50ed3a-7f77-40bc-af2e-c5953d30edbb`.
+In this case `Internal UUID` is `de50ed3a-7f77-40bc-af2e-c5953d30edbb`.
 
 7. Please quit Firefox.
 
 8. The add-ons and services data are stored in `storage/default` folder backed up in `step 4`.
-The data of Tab Session Manager is included in the folder  starting from `moz-extension+++` and containing the `extension ID`, e.g. `moz-extension+++de50ed3a-7f77-40bc-af2e-c5953d30edbb`  
+The data of Tab Session Manager is included in the folder  starting from `moz-extension+++` and containing the `Internal UUID`, e.g. `moz-extension+++de50ed3a-7f77-40bc-af2e-c5953d30edbb`  
 ![extension folder](img/extensionsFolder.png)  
 
 9. Please copy this folder (`moz-extension+++de50...`) to the `storage\default` folder. If the folder with the same name already exists, overwrite it.
