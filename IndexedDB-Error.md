@@ -10,11 +10,14 @@ In order to use `Version 3.x.x`, it is necessary to solve the IndexedDB error ac
 
 # How to solve
 IndexedDB error occurs for the following reasons.
+
 * Firefox setting is set not to remenber the history
-* IndexedDB is disabled with `about:debugging`
+* IndexedDB is not enabled in `about:config`
 * Corrupted file exists in firefox's storage
 
-### 1. Firefox setting is set not to remenber the history
+If any of these applies, IndexedDB can not be used.
+
+## Firefox setting is set not to remenber the history
 Please confirm that firefox setting is set to remenber history.
 
 1. Open `Privacy & Security` of firefox settings  
@@ -25,15 +28,13 @@ Please confirm that firefox setting is set to remenber history.
 Or  
 ![custom settings](https://user-images.githubusercontent.com/29514424/44135099-88b9c9e4-a0a2-11e8-8b29-21ee04b0f818.PNG)
 
-
-
-### 2. IndexedDB is disabled with `about:debugging`
+## IndexedDB is not enabled in `about:config`
 
 1. Please access `about:config` and confirm that the value of `dom.indexedDB.enabled` is `true`.  
 ![about:config](img/aboutConfig.png)  
-If `false`, change it to `true` and restart firefox. TSM will be available.
+If `false`, change it to `true` and restart firefox.
 
-### 3. Corrupted file exists in firefox's storage
+## Corrupted file exists in firefox's storage
 
 1. Please access `about: profiles` and open the `root directory`.  
 ![about:profiles](img/aboutProfiles.png)  
