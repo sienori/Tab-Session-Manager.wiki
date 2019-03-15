@@ -4,9 +4,9 @@ Tab Session Manager replaced the session storage system from `storage.local API`
 This is an update that greatly improves performance, but problems that can not use IndexedDB may occur due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=944918) on firefox.
 This problem is not specific to TSM, there is a problem with your browser profile.
 
-#### When updating from the previous version and this error occurred:  
+#### If this error occurs:  
 Please do not worry! The previous sessions has not disappeared.
-In order to use `Version 3.x.x`, it is necessary to solve the IndexedDB error according to the following procedure.
+In order to use Tab Session Manager, it is necessary to solve the IndexedDB error according to the following procedure.
 
 # How to solve
 IndexedDB error occurs for the following reasons.
@@ -46,10 +46,7 @@ If `false`, change it to `true` and restart firefox.
 ![storage folder](img/storageFolder.png)   
 By deleting the `storage` folder, the IndexedDB error is resolved.
 
-#### If you update from `Version 2.x.x` to `Version 3.x.x`, the previous session will be available.
-#### If you have already used `Version 3.x.x`, restore the previous session in the following way.
-
-### Restore `Version 3.x.x` data
+### Restore previous sessions data
 
 4. Please open Firefox.
 
