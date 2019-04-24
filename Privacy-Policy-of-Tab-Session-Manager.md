@@ -1,4 +1,4 @@
-**Effective Date: April 8, 2019**
+**Effective Date: April 25, 2019**
 
 ## 1. Introduction
 This page describes the Privacy Policy that applies to all information collected or submitted when you install or use Tab Session Manager ("TSM").
@@ -31,7 +31,7 @@ When accessing external sites, the privacy policy of each site is applied.
 The TSM is hosted on addons.mozilla.org(AMO) and the Chrome Web Store.
 Please refer to the links below for information on which data is collected if you download the extension or during the regular updates.  
 
-Firefox: https://www.mozilla.org/en-US/privacy/  
+Firefox: https://www.mozilla.org/en-US/privacy/firefox/  
 Chrome: https://www.google.com/policies/privacy/
 
 ## 4. Contact us
