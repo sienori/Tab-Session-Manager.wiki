@@ -8,6 +8,8 @@ This problem is not specific to TSM, there is a problem with your browser profil
 In order to use Tab Session Manager, it is necessary to solve the IndexedDB error according to the following procedure.
 
 # How to solve
+**First, try restarting your browser.** If the problem persists, please follow the steps below.
+
 IndexedDB error occurs for the following reasons.
 
 * Firefox setting is set not to remenber the history
