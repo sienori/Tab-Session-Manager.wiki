@@ -13,7 +13,6 @@ In order to use Tab Session Manager, it is necessary to solve the IndexedDB erro
 IndexedDB error occurs for the following reasons.
 
 * Firefox setting is set not to remenber the history
-* IndexedDB is not enabled in `about:config`
 * Corrupted file exists in firefox's storage
 
 If any of these applies, IndexedDB can not be used.
@@ -29,11 +28,6 @@ Please confirm that firefox setting is set to remenber history.
 Or  
 ![custom settings](https://user-images.githubusercontent.com/29514424/44135099-88b9c9e4-a0a2-11e8-8b29-21ee04b0f818.PNG)
 
-## IndexedDB is not enabled in `about:config`
-
-1. Please access `about:config` and confirm that the value of `dom.indexedDB.enabled` is `true`.  
-![about:config](img/aboutConfig.png)  
-If `false`, change it to `true` and restart firefox.
 
 ## Corrupted file exists in firefox's storage
 
